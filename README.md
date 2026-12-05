@@ -10,11 +10,11 @@ The server id is `job-board-mcp`. The display name is Direct Apply. It does not 
 
 After you deploy, the remote MCP URL is:
 
-`https://YOUR-APP.vercel.app/mcp`
+`https://job-board-mcp.vercel.app/mcp`
 
 Streamable HTTP, stateless, no API key and no environment variables.
 
-Add it in Grok Bot from **Connect apps → Add a custom connector → Remote HTTPS**, and paste that URL. Leave headers and OAuth empty. Or tell the bot: `Add this MCP server: https://YOUR-APP.vercel.app/mcp` and confirm when it asks. A localhost URL will not connect.
+Add it in Grok Bot from **Connect apps → Add a custom connector → Remote HTTPS**, and paste that URL. Leave headers and OAuth empty. Or tell the bot: `Add this MCP server: https://job-board-mcp.vercel.app/mcp` and confirm when it asks. A localhost URL will not connect.
 
 Locally:
 
