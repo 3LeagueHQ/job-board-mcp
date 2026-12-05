@@ -38,7 +38,7 @@ export default function Home() {
         <p className="mt-3 text-sm leading-relaxed text-muted">
           Streamable HTTP, stateless. After you deploy, the URL Grok Bot needs is
           {" "}
-          <span className="font-mono text-foreground">https://YOUR-APP.vercel.app/mcp</span>.
+          <span className="font-mono text-foreground">https://job-board-mcp.vercel.app/mcp</span>.
         </p>
       </section>
 
@@ -62,7 +62,7 @@ export default function Home() {
           <li>Paste the URL. Leave headers and OAuth empty, then add it.</li>
           <li>
             Or tell the bot:{" "}
-            <span className="font-mono text-foreground">Add this MCP server: https://YOUR-APP.vercel.app/mcp</span>
+            <span className="font-mono text-foreground">Add this MCP server: https://job-board-mcp.vercel.app/mcp</span>
             {" "}and confirm when it asks.
           </li>
         </ol>
